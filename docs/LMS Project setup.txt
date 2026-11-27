@@ -1,0 +1,50 @@
+# LMS Project (this was the prototype for the README. I am leavning it here just for reference to myself)
+
+Full-stack Learning Management System (LMS) started on **15/10/2026**.
+
+- **Backend:** Python, Django, Django REST Framework (DRF), and SQLite to manage data and process HTTP requests.
+- **Frontend:** React user interface to interact with the backend API.
+- **Repository:** [https://github.com/rciafardone/lms_project](https://github.com/rciafardone/lms_project)
+
+## Project Structure
+
+```text
+lms_project/
+├── backend/       # Active focus (manage.py, project config, venv)
+└── frontend/      # React application (planned)
+
+copy for quick direct access: 
+cd ~/development/learning_people/projects/lms_project
+cd ~/development/learning_people/projects/lms_project/backend
+cd ~/development/learning_people/projects/lms_project/frontend
+
+Python installed
+Django Installed >>> SQLite3 DataBase is included with Django
+Django REST Framework installed
+
+GITHUB: https://github.com/rciafardone/lms_project
+
+how to start:
+
+1) Go to project folder:
+	cd ~/development/learning_people/projects/lms_project
+
+2) Activate virtual environment:
+	source venv/bin/activate
+
+3) Start the Django development server inside the actual project folder(lms) where manager.py is:
+	cd ~/development/learning_people/projects/lms_project/backend
+	python manage.py runserver
+	
+	
+	
+cd ~/development/learning_people/projects/lms_project
+source venv/bin/activate
+cd ~/development/learning_people/projects/lms_project/backend
+python manage.py runserver
+
+
+
+
+
+
