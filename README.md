@@ -10,9 +10,16 @@ Full-stack Learning Management System (LMS) started on **15/10/2026**.
 
 ```text
 lms_project/
-├── backend/       # Active focus (manage.py, project config)
-├── frontend/      # React application (planned)
-└── venv/          # Python virtual environment
+├── backend/                  # Django project workspace
+│   ├── backend/              # Django app (models, views, serializers, admin)
+│   ├── lms/                  # Django project configuration (settings, root URLs)
+│   ├── venv/                 # Python virtual environment (ignored by Git)
+│   ├── db.sqlite3            # SQLite database (ignored by Git)
+│   └── manage.py             # Django CLI entry point
+├── docs/
+│   └── requirements.pdf      # Project specifications and requirements
+├── frontend/                 # React application (to be initialized)
+└── README.md                 # Project overview and setup guide
 ```
 
 ## Quick Navigation
@@ -38,3 +45,34 @@ cd ~/development/learning_people/projects/lms_project/frontend
    cd ~/development/learning_people/projects/lms_project/backend
    python manage.py runserver
    ```
+4. XXX `py` DONT DELETE - COPY and PASTE to add new stuff:
+   ```bash
+   XXX
+   ```
+
+## DB
+
+'''
+TABLES:
+models.py
+
+We created the tables:
+
+- User
+- Course
+- Enrollments
+
+Then we make the migration.
+From ~/development/learning_people/projects/lms_project/backend
+python manage.py makemigrations
+python manage.py migrate
+
+SERIALIZERS:
+serializers.py
+We create the serializers:
+
+- CourseSerializer:
+- EnrollmentSerializer:
+- UserSerializer:
+
+  '''
